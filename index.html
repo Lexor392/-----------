@@ -1,0 +1,123 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="form">
+    <form class="quiz" action="" method="post" novalidate>
+      <div class="quiz-step is-active" data-step="start">
+        <h1>What is your occupation?</h1>
+        <div class="quiz-options">
+          <button type="button" class="quiz-option" data-value="Business owner">Business owner</button>
+          <button type="button" class="quiz-option" data-value="Senior professional">Senior professional</button>
+          <button type="button" class="quiz-option" data-value="Investor">Investor</button>
+          <button type="button" class="quiz-option" data-value="Work permit">I want work permit</button>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="quiz-next">Далее</button>
+        </div>
+      </div>
+
+      <div class="quiz-step" data-step="passport">
+        <h1>Which passport are you holding?</h1>
+        <div class="quiz-fields">
+          <label class="quiz-label">
+            Nationality
+            <input class="quiz-input" type="text" name="nationality" placeholder="Your nationality">
+          </label>
+          <label class="quiz-label">
+            Phone number
+            <input class="quiz-input" type="tel" name="phone" placeholder="+1 555 123 4567">
+          </label>
+          <label class="quiz-label">
+            Email
+            <input class="quiz-input" type="email" name="email" placeholder="you@email.com">
+          </label>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="quiz-prev">Назад</button>
+          <button type="button" class="quiz-next">Далее</button>
+        </div>
+      </div>
+
+      <div class="quiz-step" data-step="nature">
+        <h1>What is the nature of your business?</h1>
+        <div class="quiz-fields">
+          <label class="quiz-label">
+            Your answer
+            <input class="quiz-input" type="text" name="business_nature" placeholder="Describe your business">
+          </label>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="quiz-prev">Назад</button>
+          <button type="button" class="quiz-next">Далее</button>
+        </div>
+      </div>
+
+      <div class="quiz-step" data-step="turnover">
+        <h1>Annual business turnover?</h1>
+        <div class="quiz-options">
+          <button type="button" class="quiz-option" data-value="200 000 - 500 000">200 000 - 500 000</button>
+          <button type="button" class="quiz-option" data-value="500 000 - 2 mln">500 000 - 2 mln</button>
+          <button type="button" class="quiz-option" data-value="2 mln +">2 mln +</button>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="quiz-prev">Назад</button>
+          <button type="button" class="quiz-next">Далее</button>
+        </div>
+      </div>
+
+      <div class="quiz-step" data-step="income">
+        <h1>What is your monthly income?</h1>
+        <div class="quiz-options">
+          <button type="button" class="quiz-option" data-value="15 000 - 30 000">15 000 - 30 000</button>
+          <button type="button" class="quiz-option" data-value="30 000 - 100 000">30 000 - 100 000</button>
+          <button type="button" class="quiz-option" data-value="100 000 +">100 000 +</button>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="quiz-prev">Назад</button>
+          <button type="button" class="quiz-next">Далее</button>
+        </div>
+      </div>
+
+      <div class="quiz-step" data-step="timeline">
+        <h1>When do you planing to start a process?</h1>
+        <div class="quiz-options">
+          <button type="button" class="quiz-option" data-value="1-2 weeks">1-2 weeks</button>
+          <button type="button" class="quiz-option" data-value="2-4 weeks">2-4 weeks</button>
+          <button type="button" class="quiz-option" data-value="In 1 month">In 1 month</button>
+        </div>
+        <div class="quiz-actions">
+          <button type="button" class="quiz-prev">Назад</button>
+          <button type="button" class="quiz-submit">Готово</button>
+        </div>
+      </div>
+
+      <div class="quiz-step" data-step="work-permit">
+        <h1>Thanks!</h1>
+        <p class="quiz-summary">We will contact you about a work permit.</p>
+        <div class="quiz-actions">
+          <button type="button" class="quiz-restart">Пройти еще раз</button>
+        </div>
+      </div>
+
+      <div class="quiz-step" data-step="done">
+        <h1>Thanks!</h1>
+        <p class="quiz-summary">Your answers were saved.</p>
+        <div class="quiz-actions">
+          <button type="button" class="quiz-restart">Пройти еще раз</button>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+
+</html>
